@@ -1,0 +1,6 @@
+{
+  "name": "Premium Textile Coloring Portfolio",
+  "description": "A sleek, premium visual portfolio website for custom t-shirt, hoodie, and garment coloring and fabric dyeing services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
